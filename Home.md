@@ -6,6 +6,10 @@ To use this template, do the following:
 
 ![Create repo from template](https://dsc.cloud/quickshare/Shared-Image-2023-06-22-12-43-55.png)
 
+ > Make sure to select the `Include all branches` option:
+
+![](https://dsc.cloud/quickshare/Shared-Image-2023-06-22-13-34-38.png)
+
 2. Clone the new repository and select the branch you want to use (`base`, `bastion`, `landing-zone`)
 
     ```shell 
