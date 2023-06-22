@@ -8,11 +8,11 @@ To use this template, do the following:
 
 2. Clone the new repository and select the branch you want to use (`base`, `bastion`, `landing-zone`)
 
-```shell 
-git clone https://github.com/<your_github>/ibmcloud-mzr-vpc-template.git
-cd ibmcloud-mzr-vpc-template
-git checkout <branch>
-```
+    ```shell 
+    git clone https://github.com/<your_github>/ibmcloud-mzr-vpc-template.git
+    cd ibmcloud-mzr-vpc-template
+    git checkout <branch>
+    ```
 
 3. Copy `tfvars-example` to `terraform.tfvars` and update the values as needed. See [here](https://github.com/cloud-design-dev/ibmcloud-mzr-vpc-template/blob/main/INFO.md#inputs) for full list of variables.
 
