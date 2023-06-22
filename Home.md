@@ -4,7 +4,7 @@ To use this template, do the following:
 
 1. Create a new repository using this template
 
-![Create repo from template](https://dsc.cloud/quickshare/Shared-Image-2023-06-22-12-36-10.png)
+![Create repo from template](https://dsc.cloud/quickshare/Shared-Image-2023-06-22-12-43-55.png)
 
 2. Clone the new repository and select the branch you want to use (`base`, `bastion`, `landing-zone`)
 
